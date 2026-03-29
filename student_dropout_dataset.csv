@@ -1,0 +1,601 @@
+student_id,age,gender,place_of_origin,highschool_gpa,admission_score,first_semester_gpa,socioeconomic_level,scholarship,loan,financial_aid,dropout,dropout_label
+CUC0001,20.0,Male,Bogotá,6.64,291.0,0.1,Medium-Low,1,1,1.0,0,No
+CUC0002,19.0,Female,Medellín,5.29,278.0,,Medium,0,0,0.0,1,Yes
+CUC0003,21.0,Female,Bogotá,7.82,316.0,5.11,Medium-Low,0,1,1.0,0,No
+CUC0004,23.0,Female,Cartagena,6.56,45.0,5.63,Low,0,1,0.0,0,No
+CUC0005,19.0,Female,Barranquilla,5.8,242.0,5.46,Medium,1,1,0.0,1,Yes
+CUC0006,,Female,Bogotá,3.75,229.0,3.83,Medium,1,0,0.0,1,Yes
+CUC0007,23.0,Male,Valledupar,7.17,319.0,5.51,Medium-Low,0,1,1.0,0,No
+CUC0008,21.0,Male,Barranquilla,9.33,313.0,6.49,Medium-High,0,0,0.0,0,No
+CUC0009,19.0,Male,Cartagena,9.19,320.0,6.09,Low,0,0,0.0,0,No
+CUC0010,21.0,Female,Bogotá,6.65,323.0,5.43,Medium-Low,0,1,0.0,1,Yes
+CUC0011,19.0,Female,Santa Marta,6.48,298.0,2.43,,0,0,1.0,0,No
+CUC0012,19.0,Male,Barranquilla,7.76,392.0,5.58,Medium,0,1,1.0,0,No
+CUC0013,20.0,Male,Valledupar,6.0,222.0,4.25,Medium,0,0,0.0,1,Yes
+CUC0014,16.0,Female,Medellín,7.56,,3.95,Medium-Low,0,1,1.0,1,Yes
+CUC0015,16.0,Male,Barranquilla,,304.0,5.83,Medium,1,0,0.0,0,No
+CUC0016,18.0,Female,Barranquilla,8.67,220.0,5.04,Medium-Low,1,0,0.0,0,No
+CUC0017,17.0,Female,Barranquilla,7.08,300.0,6.57,,0,0,0.0,0,No
+CUC0018,20.0,Female,Medellín,6.96,401.0,6.95,Medium-Low,0,1,0.0,0,No
+CUC0019,18.0,Male,Bogotá,6.15,311.0,4.21,Medium-Low,0,0,1.0,1,Yes
+CUC0020,12.0,Female,Montería,6.21,323.0,4.6,Medium-High,0,0,1.0,0,No
+CUC0021,22.0,Female,Bogotá,6.93,241.0,4.5,Medium-Low,1,0,0.0,0,No
+CUC0022,19.0,Female,Barranquilla,7.64,276.0,4.69,Low,0,1,,0,No
+CUC0023,20.0,Female,Cartagena,8.3,289.0,,Medium,1,0,1.0,0,No
+CUC0024,17.0,Female,Cali,,293.0,3.88,High,0,0,1.0,0,No
+CUC0025,18.0,Female,Barranquilla,8.99,380.0,5.31,Medium-Low,1,0,0.0,1,Yes
+CUC0026,20.0,Male,Barranquilla,6.87,341.0,5.7,Low,0,0,1.0,0,No
+CUC0027,17.0,Female,Barranquilla,7.17,249.0,5.29,Medium-Low,1,0,0.0,1,Yes
+CUC0028,20.0,Female,Cali,0.5,,4.06,Medium,0,0,,1,Yes
+CUC0029,18.0,Male,Cartagena,4.29,337.0,4.76,Low,0,1,1.0,1,Yes
+CUC0030,19.0,Female,Medellín,8.26,,5.39,Medium,0,0,0.0,1,Yes
+CUC0031,,Female,Montería,8.08,397.0,6.25,High,0,0,0.0,1,Yes
+CUC0032,23.0,Female,Santa Marta,6.86,254.0,5.35,Medium-Low,1,0,0.0,1,Yes
+CUC0033,19.0,Male,Cartagena,7.28,265.0,4.84,Medium-Low,1,1,,1,Yes
+CUC0034,17.0,Male,Bucaramanga,7.82,241.0,5.37,Medium-Low,1,1,1.0,1,Yes
+CUC0035,21.0,Prefer not to say,Barranquilla,5.32,297.0,3.71,Low,0,1,0.0,1,Yes
+CUC0036,17.0,Female,Barranquilla,6.57,336.0,4.8,Medium-High,1,0,0.0,0,No
+CUC0037,20.0,Male,Barranquilla,8.15,364.0,5.67,Medium-Low,0,0,0.0,1,Yes
+CUC0038,16.0,Female,Barranquilla,5.69,306.0,3.72,Medium-Low,0,0,0.0,1,Yes
+CUC0039,17.0,Female,Medellín,7.55,292.0,4.99,Medium,0,0,0.0,0,No
+CUC0040,20.0,Female,Cúcuta,5.57,318.0,3.02,Medium-Low,0,0,1.0,1,Yes
+CUC0041,,Female,Barranquilla,7.76,264.0,4.63,Medium,0,1,0.0,1,Yes
+CUC0042,20.0,Male,Barranquilla,7.16,425.0,5.52,,0,1,0.0,0,No
+CUC0043,19.0,Male,Medellín,5.26,222.0,,Medium-High,0,1,,1,Yes
+CUC0044,19.0,Male,Cúcuta,8.6,320.0,5.57,High,1,0,0.0,1,Yes
+CUC0045,17.0,Female,Bogotá,6.32,,5.31,Medium,0,1,1.0,1,Yes
+CUC0046,18.0,Male,Medellín,6.23,310.0,,High,0,0,0.0,0,No
+CUC0047,19.0,Male,Barranquilla,7.44,300.0,5.94,Low,0,0,0.0,1,Yes
+CUC0048,22.0,Male,Barranquilla,8.58,290.0,5.02,Medium-Low,0,1,0.0,1,Yes
+CUC0049,20.0,Female,Sincelejo,5.98,300.0,,Medium,0,0,,1,Yes
+CUC0050,16.0,Female,Valledupar,7.27,,4.65,Medium,0,0,0.0,0,No
+CUC0051,20.0,Male,Barranquilla,7.71,188.0,4.16,Medium-Low,0,0,0.0,1,Yes
+CUC0052,19.0,Male,Cúcuta,8.03,394.0,5.66,Medium-Low,1,1,0.0,1,Yes
+CUC0053,18.0,Female,Cartagena,7.41,232.0,4.03,Low,0,1,0.0,1,Yes
+CUC0054,21.0,Male,Bucaramanga,6.76,295.0,0.5,Medium-Low,1,0,0.0,1,Yes
+CUC0055,22.0,Male,Medellín,6.21,286.0,4.1,Low,0,1,0.0,0,No
+CUC0056,21.0,Male,Medellín,0.8,342.0,5.5,Medium,0,0,1.0,1,Yes
+CUC0057,18.0,Male,Medellín,5.91,222.0,4.53,Low,1,0,0.0,0,No
+CUC0058,19.0,Male,Cartagena,3.69,45.0,3.17,Low,0,1,0.0,1,Yes
+CUC0059,20.0,Female,Barranquilla,7.72,421.0,5.63,Medium,0,1,0.0,0,No
+CUC0060,21.0,Male,Barranquilla,8.28,235.0,4.3,Medium,1,1,0.0,1,Yes
+CUC0061,19.0,Female,Bogotá,4.36,320.0,3.85,Medium-High,0,0,1.0,1,Yes
+CUC0062,19.0,Male,Cali,5.99,274.0,3.58,Medium,1,1,0.0,1,Yes
+CUC0063,17.0,Female,Barranquilla,7.94,333.0,6.09,Medium-Low,0,1,1.0,0,No
+CUC0064,17.0,Female,Cali,9.67,311.0,4.61,Medium-High,1,1,0.0,1,Yes
+CUC0065,21.0,Male,Valledupar,7.22,275.0,0.1,Medium,0,0,0.0,0,No
+CUC0066,22.0,Female,Barranquilla,,337.0,5.14,,0,1,1.0,1,Yes
+CUC0067,19.0,Male,Cali,6.98,409.0,,Medium,0,0,0.0,0,No
+CUC0068,22.0,Non-binary,Bogotá,8.85,300.0,8.21,Medium-High,0,0,0.0,0,No
+CUC0069,20.0,Male,Bucaramanga,6.42,,5.3,Medium-Low,0,0,0.0,1,Yes
+CUC0070,18.0,Male,Barranquilla,6.24,239.0,3.34,Medium-Low,0,0,1.0,1,Yes
+CUC0071,,Male,Cali,6.62,257.0,4.44,Low,0,0,0.0,0,No
+CUC0072,23.0,Prefer not to say,Montería,6.06,336.0,3.14,Low,0,1,1.0,1,Yes
+CUC0073,19.0,Female,Cúcuta,7.35,392.0,5.59,Medium-Low,0,0,0.0,0,No
+CUC0074,23.0,Female,Cali,9.15,330.0,5.35,Medium,1,1,1.0,1,Yes
+CUC0075,16.0,Male,Medellín,7.59,,,Low,0,0,0.0,0,No
+CUC0076,21.0,Female,Cartagena,6.9,310.0,4.47,Medium-High,0,0,1.0,0,No
+CUC0077,20.0,Male,Bucaramanga,6.85,241.0,4.42,Medium,0,0,0.0,1,Yes
+CUC0078,19.0,Female,Cartagena,5.32,343.0,3.88,Medium,0,0,1.0,1,Yes
+CUC0079,20.0,Male,Barranquilla,8.26,359.0,,Medium-High,1,0,0.0,0,No
+CUC0080,16.0,Male,Cúcuta,7.11,285.0,4.62,Low,0,0,0.0,0,No
+CUC0081,19.0,Male,Cali,6.98,284.0,6.49,Medium-Low,1,0,0.0,0,No
+CUC0082,20.0,Female,Cali,10.0,325.0,7.18,,0,0,0.0,0,No
+CUC0083,22.0,Female,Barranquilla,7.56,286.0,5.55,Medium-High,1,0,0.0,0,No
+CUC0084,18.0,Male,Cartagena,6.3,306.0,5.0,Medium,0,0,1.0,0,No
+CUC0085,18.0,Female,Bogotá,6.69,425.0,5.91,Medium-Low,1,0,1.0,1,Yes
+CUC0086,18.0,Male,Cartagena,8.58,296.0,3.9,High,0,1,0.0,1,Yes
+CUC0087,21.0,Female,Barranquilla,7.34,290.0,4.79,Low,0,1,1.0,0,No
+CUC0088,,Male,Cartagena,5.47,274.0,4.87,Medium-High,0,1,0.0,0,No
+CUC0089,18.0,Male,Sincelejo,8.3,351.0,5.8,High,0,0,0.0,0,No
+CUC0090,21.0,Female,Barranquilla,6.4,300.0,3.42,Low,1,1,1.0,1,Yes
+CUC0091,20.0,Male,Valledupar,9.45,274.0,5.85,Medium,0,1,0.0,1,Yes
+CUC0092,,Male,Bogotá,8.5,383.0,7.66,Low,0,1,1.0,0,No
+CUC0093,18.0,Female,Bucaramanga,6.66,388.0,6.45,Medium-Low,1,0,0.0,1,Yes
+CUC0094,19.0,Female,Santa Marta,8.74,277.0,5.54,Medium,0,1,0.0,1,Yes
+CUC0095,19.0,Male,Medellín,7.28,498.0,5.37,Medium,1,1,0.0,0,No
+CUC0096,17.0,Male,Cali,8.22,365.0,5.56,Medium-High,1,0,,1,Yes
+CUC0097,20.0,Female,Bucaramanga,7.78,272.0,3.6,Medium,0,1,,0,No
+CUC0098,20.0,Male,Bogotá,,353.0,4.07,Medium-Low,1,0,,1,Yes
+CUC0099,20.0,Male,Bogotá,6.43,,5.51,Medium-High,0,0,1.0,0,No
+CUC0100,,Male,Cartagena,8.44,359.0,5.71,High,0,0,1.0,1,Yes
+CUC0101,17.0,Female,Santa Marta,6.8,243.0,,Low,0,1,0.0,1,Yes
+CUC0102,19.0,Female,Santa Marta,,350.0,4.85,High,0,0,0.0,1,Yes
+CUC0103,19.0,Male,Santa Marta,,311.0,6.3,Low,1,0,0.0,0,No
+CUC0104,18.0,Male,Bogotá,7.71,258.0,6.48,Medium-High,1,0,0.0,0,No
+CUC0105,19.0,Male,Santa Marta,9.68,288.0,8.08,Medium-Low,0,0,0.0,0,No
+CUC0106,20.0,Female,Barranquilla,5.92,348.0,4.61,Low,0,0,1.0,1,Yes
+CUC0107,23.0,Male,Medellín,0.5,316.0,5.42,Medium-Low,1,1,0.0,0,No
+CUC0108,20.0,Male,Barranquilla,8.89,342.0,4.69,Medium,0,1,0.0,1,Yes
+CUC0109,20.0,Female,Bogotá,7.1,419.0,7.04,Medium-Low,0,0,0.0,1,Yes
+CUC0110,19.0,Male,Bogotá,7.74,224.0,3.78,Low,0,0,0.0,1,Yes
+CUC0111,16.0,Female,Bogotá,5.93,399.0,5.26,Medium,1,0,0.0,0,No
+CUC0112,19.0,Male,Cali,7.71,316.0,4.38,Medium-High,0,1,1.0,1,Yes
+CUC0113,20.0,Male,Bogotá,6.98,261.0,4.18,Medium-Low,1,0,,1,Yes
+CUC0114,24.0,Male,Bogotá,8.38,237.0,4.44,Low,1,0,1.0,0,No
+CUC0115,19.0,Female,Barranquilla,8.62,300.0,5.13,Medium-Low,0,0,0.0,1,Yes
+CUC0116,20.0,Female,Bogotá,10.0,361.0,6.18,Low,0,1,0.0,1,Yes
+CUC0117,,Female,Barranquilla,7.9,303.0,4.88,Medium-High,1,1,0.0,0,No
+CUC0118,17.0,Male,Barranquilla,7.59,393.0,,Medium-High,0,1,1.0,0,No
+CUC0119,22.0,Female,Cartagena,7.43,230.0,3.73,Medium,1,1,1.0,1,Yes
+CUC0120,21.0,Male,Cartagena,6.78,309.0,5.1,Medium-Low,1,0,0.0,0,No
+CUC0121,21.0,Male,Cartagena,7.61,241.0,5.97,Medium,0,0,0.0,0,No
+CUC0122,18.0,Female,Medellín,6.85,330.0,4.6,Medium,1,0,0.0,1,Yes
+CUC0123,22.0,Male,Bogotá,7.4,,4.84,,1,0,0.0,0,No
+CUC0124,17.0,Male,Bucaramanga,8.78,287.0,5.47,Medium,1,0,1.0,0,No
+CUC0125,21.0,Male,Medellín,5.99,167.0,4.76,Medium,0,0,0.0,1,Yes
+CUC0126,24.0,Male,Medellín,8.57,321.0,5.96,Medium,0,0,0.0,0,No
+CUC0127,18.0,Male,Barranquilla,8.78,334.0,5.48,Medium-Low,0,1,0.0,1,Yes
+CUC0128,18.0,Female,Bogotá,7.06,332.0,5.6,High,1,1,0.0,1,Yes
+CUC0129,20.0,Male,Bogotá,4.65,378.0,3.37,Medium,0,1,0.0,1,Yes
+CUC0130,18.0,Female,Bogotá,6.47,251.0,,Medium,1,1,0.0,0,No
+CUC0131,16.0,Female,Cartagena,8.76,347.0,6.39,Medium-Low,0,0,1.0,0,No
+CUC0132,20.0,Male,Medellín,7.17,376.0,5.21,Medium,0,1,1.0,0,No
+CUC0133,17.0,Male,Cartagena,6.0,212.0,3.22,Medium,0,0,0.0,0,No
+CUC0134,20.0,Male,Santa Marta,6.59,500.0,4.14,Low,1,1,1.0,1,Yes
+CUC0135,18.0,Female,Santa Marta,8.21,282.0,5.87,Low,0,0,0.0,1,Yes
+CUC0136,23.0,Male,Cali,7.86,306.0,6.48,Medium,0,1,0.0,1,Yes
+CUC0137,18.0,Female,Cúcuta,6.91,329.0,4.51,Medium,0,0,0.0,1,Yes
+CUC0138,19.0,Male,Barranquilla,6.76,283.0,5.15,Medium,1,0,0.0,1,Yes
+CUC0139,21.0,Female,Barranquilla,6.73,273.0,2.79,Medium-Low,0,1,0.0,0,No
+CUC0140,17.0,Male,Barranquilla,6.09,312.0,4.09,Medium,0,0,0.0,0,No
+CUC0141,20.0,Male,Cartagena,9.14,250.0,5.59,Low,1,1,0.0,0,No
+CUC0142,,Female,Bucaramanga,6.81,250.0,3.75,,1,1,1.0,1,Yes
+CUC0143,16.0,Female,Barranquilla,8.66,347.0,,Low,1,1,0.0,0,No
+CUC0144,,Male,Pereira,9.03,247.0,4.94,Low,0,1,0.0,1,Yes
+CUC0145,20.0,Female,Barranquilla,8.4,347.0,6.12,Low,0,1,0.0,1,Yes
+CUC0146,21.0,Female,Cúcuta,6.68,335.0,4.85,Medium-Low,1,0,0.0,0,No
+CUC0147,17.0,Female,Bogotá,7.68,215.0,2.73,Low,0,1,0.0,1,Yes
+CUC0148,17.0,Female,Barranquilla,7.17,,2.96,Medium-Low,1,1,1.0,1,Yes
+CUC0149,21.0,Male,Medellín,6.12,376.0,4.46,Medium,0,1,0.0,1,Yes
+CUC0150,20.0,Male,Barranquilla,7.59,,5.36,Medium-Low,0,0,0.0,1,Yes
+CUC0151,20.0,Male,Barranquilla,5.79,284.0,1.84,Medium-Low,0,1,0.0,1,Yes
+CUC0152,20.0,Female,Bogotá,8.63,335.0,5.44,Medium-High,0,1,0.0,0,No
+CUC0153,18.0,Female,Santa Marta,,353.0,4.63,Low,0,1,0.0,0,No
+CUC0154,20.0,Male,Medellín,7.44,296.0,6.37,Medium,0,0,0.0,1,Yes
+CUC0155,20.0,Male,Bogotá,7.54,277.0,4.71,Low,1,0,0.0,1,Yes
+CUC0156,18.0,Female,Cartagena,6.89,388.0,5.77,Low,0,0,0.0,1,Yes
+CUC0157,23.0,Prefer not to say,Cali,7.9,406.0,6.12,Medium,1,1,0.0,0,No
+CUC0158,20.0,Female,Barranquilla,6.63,364.0,3.25,Medium,1,1,1.0,1,Yes
+CUC0159,17.0,Male,Bogotá,8.25,315.0,6.29,Medium-High,0,0,0.0,0,No
+CUC0160,21.0,Male,Barranquilla,5.58,266.0,4.3,Medium,0,0,1.0,0,No
+CUC0161,18.0,Male,Barranquilla,7.35,264.0,5.35,High,1,0,1.0,0,No
+CUC0162,21.0,Female,Cali,9.53,,,Low,0,0,0.0,0,No
+CUC0163,22.0,Male,Barranquilla,6.0,333.0,2.82,Low,1,1,0.0,0,No
+CUC0164,18.0,Female,Medellín,6.39,387.0,6.75,Low,1,1,0.0,0,No
+CUC0165,21.0,Male,Cali,7.82,346.0,5.34,Low,1,0,0.0,0,No
+CUC0166,20.0,Female,Barranquilla,7.42,227.0,4.96,Medium,0,0,0.0,1,Yes
+CUC0167,21.0,Female,Medellín,7.62,368.0,5.6,Medium,0,0,1.0,1,Yes
+CUC0168,23.0,Female,Barranquilla,7.79,255.0,4.65,,0,1,1.0,1,Yes
+CUC0169,19.0,Male,Valledupar,,289.0,4.8,High,0,0,,1,Yes
+CUC0170,18.0,Male,Medellín,8.53,324.0,6.08,Medium-High,1,0,0.0,0,No
+CUC0171,18.0,Male,Santa Marta,7.69,420.0,4.62,Medium-Low,0,0,0.0,0,No
+CUC0172,18.0,Female,Medellín,6.91,481.0,6.67,Low,0,1,1.0,0,No
+CUC0173,19.0,Female,Barranquilla,8.01,343.0,5.29,Low,1,1,0.0,1,Yes
+CUC0174,20.0,Female,Cartagena,9.48,300.0,5.05,Low,0,1,0.0,1,Yes
+CUC0175,20.0,Female,Cúcuta,7.04,339.0,4.8,Low,0,0,1.0,1,Yes
+CUC0176,21.0,Female,Cartagena,6.03,359.0,6.0,Medium,0,0,0.0,1,Yes
+CUC0177,,Male,Santa Marta,8.53,292.0,5.11,,1,0,1.0,1,Yes
+CUC0178,22.0,Female,Bucaramanga,7.06,,5.95,Medium-Low,0,1,0.0,1,Yes
+CUC0179,19.0,Male,Barranquilla,4.59,323.0,3.35,High,1,0,0.0,1,Yes
+CUC0180,25.0,Male,Barranquilla,9.9,337.0,6.4,Medium,0,0,1.0,0,No
+CUC0181,,Female,Cartagena,6.56,347.0,5.65,High,1,1,0.0,0,No
+CUC0182,18.0,Male,Bogotá,7.09,333.0,6.85,Low,1,1,0.0,0,No
+CUC0183,17.0,Male,Montería,7.6,356.0,5.4,,0,0,0.0,1,Yes
+CUC0184,20.0,Female,Pereira,7.43,276.0,5.6,Medium,0,0,0.0,1,Yes
+CUC0185,19.0,Male,Bogotá,8.05,279.0,5.38,Low,0,0,,0,No
+CUC0186,21.0,Female,Barranquilla,6.68,249.0,5.67,Low,1,1,0.0,1,Yes
+CUC0187,20.0,Male,Santa Marta,7.82,334.0,4.88,Medium,0,1,0.0,1,Yes
+CUC0188,19.0,Male,Barranquilla,6.89,353.0,5.89,Medium,0,0,0.0,0,No
+CUC0189,18.0,Male,Montería,8.09,500.0,5.48,Medium-Low,0,0,1.0,1,Yes
+CUC0190,16.0,Male,Bogotá,7.94,402.0,5.93,Medium-Low,0,1,1.0,1,Yes
+CUC0191,19.0,Female,Cartagena,6.08,310.0,4.68,Medium-Low,0,1,0.0,1,Yes
+CUC0192,21.0,Male,Barranquilla,8.5,500.0,6.13,Low,0,0,0.0,0,No
+CUC0193,20.0,Female,Cartagena,6.56,250.0,4.35,Medium-Low,0,0,0.0,0,No
+CUC0194,17.0,Female,Medellín,8.17,289.0,5.6,Low,1,0,0.0,0,No
+CUC0195,20.0,Female,Cartagena,7.64,348.0,6.95,Low,1,0,1.0,0,No
+CUC0196,20.0,Female,Barranquilla,9.9,,,High,0,1,1.0,0,No
+CUC0197,18.0,Female,Cali,6.93,294.0,5.66,Medium,1,1,0.0,0,No
+CUC0198,20.0,Male,Bucaramanga,6.78,306.0,4.48,Medium,1,1,0.0,0,No
+CUC0199,,Male,Barranquilla,7.18,227.0,3.79,Medium-Low,1,0,0.0,1,Yes
+CUC0200,17.0,Male,Barranquilla,6.84,290.0,5.68,Medium-Low,0,1,0.0,0,No
+CUC0201,20.0,Female,Barranquilla,8.16,359.0,6.61,Medium-Low,0,0,0.0,1,Yes
+CUC0202,21.0,Male,Cartagena,5.26,342.0,5.74,,0,0,1.0,1,Yes
+CUC0203,22.0,Female,Cartagena,5.94,338.0,4.16,Low,1,0,1.0,0,No
+CUC0204,22.0,Female,Medellín,5.92,313.0,4.34,Medium,0,0,0.0,1,Yes
+CUC0205,17.0,Male,Barranquilla,8.34,310.0,4.14,Medium,0,1,0.0,0,No
+CUC0206,18.0,Female,Bogotá,9.25,274.0,5.45,Medium,0,0,1.0,1,Yes
+CUC0207,21.0,Male,Cartagena,7.07,348.0,6.17,Medium-Low,0,0,,0,No
+CUC0208,21.0,Male,Medellín,7.0,333.0,4.73,Medium-High,0,0,0.0,0,No
+CUC0209,21.0,Female,Sincelejo,7.28,337.0,5.87,,0,0,0.0,0,No
+CUC0210,27.0,Female,Barranquilla,8.59,281.0,10.0,Medium-Low,0,0,1.0,1,Yes
+CUC0211,21.0,Female,Cali,6.09,192.0,4.18,Medium-Low,0,0,0.0,1,Yes
+CUC0212,62.0,Male,Bogotá,7.49,370.0,4.56,Medium,1,1,0.0,0,No
+CUC0213,21.0,Male,Bogotá,8.37,284.0,5.55,High,1,0,1.0,1,Yes
+CUC0214,21.0,Female,Cali,7.8,263.0,2.4,Medium-Low,1,0,1.0,0,No
+CUC0215,,Female,Cali,7.43,348.0,5.26,,1,0,1.0,0,No
+CUC0216,21.0,Female,Sincelejo,8.4,288.0,4.04,Medium-High,0,1,0.0,1,Yes
+CUC0217,18.0,Male,Barranquilla,3.96,368.0,5.08,Medium-Low,0,0,0.0,1,Yes
+CUC0218,19.0,Female,Barranquilla,8.01,344.0,6.37,Medium-Low,1,0,1.0,1,Yes
+CUC0219,19.0,Male,Cali,6.42,,5.4,Medium-Low,0,0,1.0,0,No
+CUC0220,,Male,Cartagena,5.0,235.0,5.03,High,0,0,0.0,1,Yes
+CUC0221,24.0,Female,Barranquilla,7.81,377.0,4.92,Low,0,0,0.0,1,Yes
+CUC0222,16.0,Male,Barranquilla,8.85,,7.5,Medium,0,1,1.0,0,No
+CUC0223,21.0,Non-binary,Barranquilla,7.04,290.0,10.0,,0,1,,0,No
+CUC0224,16.0,Male,Bucaramanga,8.34,318.0,5.45,Medium,0,0,0.0,1,Yes
+CUC0225,19.0,Male,Barranquilla,9.13,212.0,9.9,Medium-Low,0,1,0.0,1,Yes
+CUC0226,22.0,Female,Bogotá,8.78,332.0,4.95,Medium,1,1,0.0,0,No
+CUC0227,20.0,Female,Barranquilla,9.17,253.0,4.9,Medium-High,0,0,0.0,0,No
+CUC0228,17.0,Female,Bogotá,8.09,236.0,4.51,,0,0,0.0,0,No
+CUC0229,18.0,Female,Barranquilla,7.29,226.0,4.16,,0,0,0.0,1,Yes
+CUC0230,21.0,Female,Medellín,5.28,371.0,3.65,Low,1,0,0.0,1,Yes
+CUC0231,18.0,Female,Barranquilla,6.9,275.0,5.86,Medium,0,1,0.0,0,No
+CUC0232,20.0,Female,Santa Marta,6.19,394.0,,Low,0,1,,1,Yes
+CUC0233,20.0,Male,Barranquilla,9.81,281.0,6.42,Medium-Low,0,1,1.0,0,No
+CUC0234,18.0,Female,Medellín,6.99,216.0,3.93,Medium,0,1,0.0,1,Yes
+CUC0235,24.0,Male,Bucaramanga,7.35,249.0,3.16,Medium-Low,1,0,0.0,1,Yes
+CUC0236,21.0,Prefer not to say,Cartagena,7.86,378.0,6.05,Medium,1,0,1.0,0,No
+CUC0237,,Female,Medellín,7.25,301.0,3.35,High,0,1,0.0,0,No
+CUC0238,20.0,Male,Bogotá,9.23,280.0,5.77,Low,0,0,1.0,1,Yes
+CUC0239,18.0,Female,Bogotá,6.45,319.0,3.59,Medium,1,1,1.0,0,No
+CUC0240,21.0,Female,Cartagena,7.43,338.0,7.16,Medium-Low,0,1,0.0,1,Yes
+CUC0241,18.0,Male,Sincelejo,6.31,371.0,5.89,Low,0,1,1.0,1,Yes
+CUC0242,19.0,Female,Cartagena,5.62,390.0,4.96,Low,0,1,0.0,1,Yes
+CUC0243,21.0,Female,Medellín,6.47,290.0,5.79,High,1,0,0.0,0,No
+CUC0244,21.0,Male,Cali,7.16,237.0,3.88,Medium-High,0,1,,0,No
+CUC0245,62.0,Female,Medellín,6.68,287.0,5.22,Medium-High,0,1,0.0,0,No
+CUC0246,19.0,Male,Barranquilla,6.37,324.0,4.99,High,1,0,1.0,1,Yes
+CUC0247,19.0,Female,Medellín,5.51,257.0,4.26,Low,0,1,,1,Yes
+CUC0248,18.0,Non-binary,Cúcuta,7.1,257.0,5.88,Medium-Low,0,0,0.0,1,Yes
+CUC0249,23.0,Female,Barranquilla,,329.0,5.06,Medium,1,1,0.0,0,No
+CUC0250,20.0,Female,Cali,8.11,307.0,5.75,Medium-Low,0,0,0.0,1,Yes
+CUC0251,17.0,Female,Barranquilla,,312.0,3.67,Medium-Low,0,0,0.0,1,Yes
+CUC0252,21.0,Female,Medellín,5.45,,3.2,Medium-Low,0,0,0.0,1,Yes
+CUC0253,24.0,Male,Barranquilla,6.83,297.0,4.75,Medium,0,1,1.0,0,No
+CUC0254,22.0,Female,Medellín,6.3,259.0,4.47,Medium,0,0,0.0,1,Yes
+CUC0255,16.0,Male,Santa Marta,,359.0,4.55,Low,0,0,1.0,0,No
+CUC0256,19.0,Female,Bogotá,8.81,367.0,8.34,Medium-Low,0,0,0.0,1,Yes
+CUC0257,22.0,Male,Cartagena,4.95,208.0,4.84,Medium,1,1,1.0,1,Yes
+CUC0258,18.0,Male,Santa Marta,7.34,259.0,5.4,Medium,0,0,1.0,0,No
+CUC0259,20.0,Male,Pereira,7.01,228.0,4.59,Low,0,0,0.0,0,No
+CUC0260,21.0,Female,Barranquilla,8.01,274.0,5.06,Medium,0,1,,0,No
+CUC0261,18.0,Male,Bogotá,7.46,305.0,,Low,1,0,1.0,1,Yes
+CUC0262,19.0,Female,Barranquilla,6.3,230.0,4.28,Medium-Low,0,1,0.0,1,Yes
+CUC0263,16.0,Male,Sincelejo,6.82,259.0,4.85,Medium,0,0,1.0,1,Yes
+CUC0264,17.0,Male,Pereira,6.24,255.0,3.22,Medium,0,1,0.0,1,Yes
+CUC0265,19.0,Female,Medellín,8.49,321.0,6.05,Medium-Low,0,0,0.0,0,No
+CUC0266,17.0,Female,Montería,7.23,314.0,5.0,Medium,0,0,0.0,0,No
+CUC0267,23.0,Male,Medellín,9.48,270.0,4.17,Medium,1,1,1.0,0,No
+CUC0268,17.0,Female,Cartagena,7.13,320.0,4.35,Medium,0,0,0.0,1,Yes
+CUC0269,19.0,Female,Barranquilla,6.35,280.0,4.17,Medium,0,1,1.0,0,No
+CUC0270,20.0,Female,Santa Marta,5.38,295.0,5.89,Medium,0,0,,0,No
+CUC0271,,Male,Barranquilla,5.04,402.0,5.18,Medium-Low,1,0,0.0,0,No
+CUC0272,17.0,Male,Montería,5.3,384.0,3.49,Low,0,0,0.0,1,Yes
+CUC0273,22.0,Female,Santa Marta,7.52,239.0,5.26,Medium-Low,0,1,1.0,1,Yes
+CUC0274,20.0,Male,Cali,7.81,356.0,4.26,Medium-Low,0,0,0.0,1,Yes
+CUC0275,18.0,Female,Barranquilla,5.3,355.0,5.49,Medium,0,0,1.0,1,Yes
+CUC0276,20.0,Female,Bogotá,8.27,247.0,,Medium,0,0,0.0,1,Yes
+CUC0277,20.0,Female,Barranquilla,6.62,355.0,5.02,Medium-Low,0,0,0.0,1,Yes
+CUC0278,18.0,Female,Bogotá,7.38,45.0,6.88,Low,0,0,1.0,0,No
+CUC0279,20.0,Prefer not to say,Barranquilla,9.13,248.0,4.44,Medium-Low,0,1,0.0,1,Yes
+CUC0280,19.0,Male,Cúcuta,8.28,260.0,4.03,Medium-Low,0,0,0.0,1,Yes
+CUC0281,20.0,Female,Medellín,6.88,366.0,4.77,Medium,0,1,0.0,1,Yes
+CUC0282,21.0,Male,Bogotá,6.13,325.0,5.64,Low,0,0,0.0,0,No
+CUC0283,23.0,Female,Bogotá,4.62,340.0,2.75,,1,1,,0,No
+CUC0284,17.0,Female,Bogotá,6.34,329.0,2.28,High,1,1,1.0,1,Yes
+CUC0285,24.0,Female,Cartagena,6.95,331.0,4.71,Low,1,0,0.0,1,Yes
+CUC0286,16.0,Prefer not to say,Medellín,6.02,237.0,4.63,Medium-Low,1,1,0.0,0,No
+CUC0287,19.0,Female,Pereira,7.04,,6.46,Low,0,0,0.0,1,Yes
+CUC0288,21.0,Male,Medellín,7.29,374.0,5.11,Medium,1,1,0.0,1,Yes
+CUC0289,20.0,Male,Sincelejo,6.93,297.0,4.53,Medium,0,1,0.0,1,Yes
+CUC0290,18.0,Female,Montería,6.42,,5.78,Medium-Low,0,0,1.0,1,Yes
+CUC0291,19.0,Male,Barranquilla,7.4,226.0,3.0,Medium,0,0,1.0,1,Yes
+CUC0292,19.0,Male,Cúcuta,7.73,338.0,5.16,Medium-High,0,0,0.0,0,No
+CUC0293,18.0,Male,Barranquilla,5.89,341.0,4.87,Low,1,0,0.0,1,Yes
+CUC0294,21.0,Male,Santa Marta,8.89,307.0,6.25,Low,0,0,0.0,1,Yes
+CUC0295,20.0,Male,Bogotá,7.08,372.0,4.96,Medium-High,0,0,0.0,0,No
+CUC0296,,Male,Bucaramanga,7.22,292.0,5.03,Medium,1,0,0.0,1,Yes
+CUC0297,21.0,Male,Bucaramanga,8.05,341.0,3.43,Medium-High,0,1,0.0,1,Yes
+CUC0298,20.0,Male,Santa Marta,7.48,254.0,4.3,Medium,0,0,0.0,0,No
+CUC0299,21.0,Prefer not to say,Santa Marta,8.34,309.0,6.02,Medium-High,1,0,0.0,0,No
+CUC0300,21.0,Male,Bogotá,7.54,300.0,4.31,Medium-Low,0,1,0.0,1,Yes
+CUC0301,18.0,Male,Barranquilla,6.47,322.0,4.9,Medium,0,0,1.0,0,No
+CUC0302,18.0,Female,Bogotá,7.63,290.0,5.58,Medium-High,0,0,0.0,0,No
+CUC0303,21.0,Male,Barranquilla,5.83,303.0,4.13,Medium,0,0,0.0,0,No
+CUC0304,21.0,Female,Cali,7.33,355.0,5.58,Low,1,1,0.0,0,No
+CUC0305,19.0,Female,Bogotá,7.16,286.0,4.07,Medium-Low,0,1,0.0,1,Yes
+CUC0306,,Male,Valledupar,6.95,222.0,4.27,Low,0,0,1.0,1,Yes
+CUC0307,22.0,Male,Cartagena,7.05,406.0,6.16,Medium-Low,0,1,0.0,0,No
+CUC0308,18.0,Female,Montería,4.94,386.0,4.68,Medium-Low,0,0,0.0,1,Yes
+CUC0309,21.0,Female,Barranquilla,6.54,239.0,3.85,Medium,1,1,0.0,0,No
+CUC0310,19.0,Male,Bucaramanga,7.31,348.0,5.58,Medium,0,1,1.0,0,No
+CUC0311,19.0,Female,Pereira,7.39,282.0,5.66,Medium-Low,0,1,0.0,1,Yes
+CUC0312,22.0,Male,Medellín,5.97,324.0,2.79,Medium,0,0,0.0,0,No
+CUC0313,21.0,Prefer not to say,Cartagena,8.72,326.0,6.92,Low,1,0,0.0,0,No
+CUC0314,21.0,Male,Santa Marta,6.16,297.0,,Low,1,0,0.0,1,Yes
+CUC0315,22.0,Female,Barranquilla,8.36,267.0,5.75,Low,0,1,0.0,0,No
+CUC0316,20.0,Female,Medellín,7.71,272.0,6.18,Medium,0,0,0.0,0,No
+CUC0317,21.0,Female,Bogotá,6.42,260.0,3.21,Low,0,1,0.0,1,Yes
+CUC0318,19.0,Female,Barranquilla,9.33,264.0,5.14,Medium-Low,1,1,1.0,1,Yes
+CUC0319,20.0,Male,Bogotá,5.77,306.0,4.17,Medium-Low,0,0,0.0,1,Yes
+CUC0320,19.0,Male,Barranquilla,8.3,271.0,4.66,Medium-High,1,1,0.0,0,No
+CUC0321,20.0,Male,Barranquilla,8.4,348.0,,Low,0,1,0.0,1,Yes
+CUC0322,21.0,Male,Barranquilla,6.4,392.0,4.46,Medium,1,1,1.0,1,Yes
+CUC0323,18.0,Female,Valledupar,8.87,278.0,5.16,Medium,0,1,0.0,0,No
+CUC0324,24.0,Male,Medellín,6.9,323.0,5.23,Medium,0,1,1.0,1,Yes
+CUC0325,,Male,Valledupar,7.55,337.0,4.34,Medium-High,0,0,0.0,0,No
+CUC0326,17.0,Non-binary,Bogotá,7.51,336.0,5.04,Low,0,1,0.0,1,Yes
+CUC0327,22.0,Female,Bogotá,7.04,314.0,5.34,Low,1,0,0.0,1,Yes
+CUC0328,13.0,Female,Medellín,8.17,351.0,5.48,Medium-High,1,1,0.0,1,Yes
+CUC0329,21.0,Prefer not to say,Bogotá,8.15,337.0,5.61,Medium-Low,1,1,1.0,0,No
+CUC0330,21.0,Male,Barranquilla,5.1,242.0,3.27,Medium,0,0,1.0,1,Yes
+CUC0331,19.0,Male,Cartagena,8.77,358.0,4.73,Medium,0,1,0.0,0,No
+CUC0332,18.0,Female,Barranquilla,,359.0,4.79,Medium,1,0,0.0,0,No
+CUC0333,20.0,Female,Cartagena,8.44,268.0,6.99,Medium-High,0,0,1.0,0,No
+CUC0334,18.0,Male,Cartagena,8.55,312.0,10.0,High,0,0,,0,No
+CUC0335,21.0,Female,Barranquilla,,348.0,4.94,Medium,0,1,0.0,1,Yes
+CUC0336,19.0,Male,Barranquilla,6.71,298.0,5.43,Medium-Low,0,1,0.0,1,Yes
+CUC0337,18.0,Male,Santa Marta,5.87,369.0,3.71,Medium-High,0,1,,0,No
+CUC0338,,Female,Medellín,6.94,440.0,7.3,Low,0,0,0.0,0,No
+CUC0339,20.0,Female,Barranquilla,6.83,267.0,4.86,Medium-Low,0,1,0.0,1,Yes
+CUC0340,18.0,Female,Sincelejo,8.14,234.0,6.54,Medium-High,1,1,0.0,1,Yes
+CUC0341,18.0,Male,Barranquilla,8.77,,5.25,Medium-Low,0,0,0.0,0,No
+CUC0342,20.0,Female,Cali,8.87,350.0,7.73,Medium-Low,0,0,0.0,1,Yes
+CUC0343,20.0,Male,Sincelejo,6.53,297.0,5.42,Low,0,0,0.0,0,No
+CUC0344,18.0,Male,Barranquilla,6.95,390.0,5.97,Medium-High,1,1,1.0,0,No
+CUC0345,19.0,Female,Barranquilla,5.18,236.0,3.96,Medium,0,1,0.0,1,Yes
+CUC0346,20.0,Non-binary,Barranquilla,6.23,348.0,4.67,Medium,0,1,0.0,0,No
+CUC0347,17.0,Female,Bogotá,8.36,277.0,6.5,Medium-Low,0,0,1.0,1,Yes
+CUC0348,17.0,Female,Barranquilla,9.14,405.0,6.67,Medium,0,1,1.0,0,No
+CUC0349,18.0,Female,Cali,5.72,420.0,3.32,,0,0,0.0,1,Yes
+CUC0350,19.0,Female,Barranquilla,6.49,268.0,3.52,Medium-Low,1,0,0.0,1,Yes
+CUC0351,20.0,Male,Medellín,7.17,280.0,4.74,Medium-Low,1,1,1.0,0,No
+CUC0352,22.0,Male,Sincelejo,7.54,357.0,5.81,,0,0,1.0,0,No
+CUC0353,21.0,Male,Santa Marta,6.23,289.0,4.49,High,0,1,1.0,0,No
+CUC0354,19.0,Male,Cartagena,,,6.41,Medium,1,0,1.0,1,Yes
+CUC0355,19.0,Female,Bogotá,6.63,311.0,3.09,Medium-High,0,1,0.0,1,Yes
+CUC0356,17.0,Female,Cartagena,7.18,204.0,4.58,Medium-Low,1,0,0.0,1,Yes
+CUC0357,19.0,Male,Medellín,7.86,309.0,3.75,Medium,0,0,0.0,0,No
+CUC0358,19.0,Male,Bogotá,7.21,,5.56,Medium,1,0,0.0,0,No
+CUC0359,20.0,Female,Barranquilla,6.68,283.0,4.62,Medium,1,0,0.0,0,No
+CUC0360,18.0,Male,Bucaramanga,7.07,389.0,5.89,High,1,1,0.0,1,Yes
+CUC0361,21.0,Female,Bogotá,7.09,241.0,3.86,,1,0,0.0,1,Yes
+CUC0362,23.0,Female,Barranquilla,6.76,355.0,6.32,Low,0,1,1.0,0,No
+CUC0363,,Female,Bogotá,,295.0,5.81,Medium,1,1,0.0,1,Yes
+CUC0364,20.0,Female,Bogotá,9.12,295.0,6.4,Medium,0,0,0.0,1,Yes
+CUC0365,21.0,Female,Montería,7.87,353.0,5.54,Medium,0,0,0.0,0,No
+CUC0366,19.0,Male,Cali,6.85,329.0,5.58,Low,1,1,0.0,1,Yes
+CUC0367,20.0,Female,Santa Marta,,341.0,5.03,Medium,1,1,1.0,1,Yes
+CUC0368,20.0,Female,Barranquilla,6.8,363.0,6.01,Medium-Low,1,1,0.0,1,Yes
+CUC0369,20.0,Male,Bogotá,8.61,292.0,7.11,Medium-Low,0,0,1.0,0,No
+CUC0370,18.0,Female,Medellín,,276.0,6.06,Medium,1,1,0.0,0,No
+CUC0371,20.0,Female,Barranquilla,7.07,250.0,4.02,Medium,1,0,0.0,0,No
+CUC0372,20.0,Female,Barranquilla,7.74,265.0,5.4,Medium-Low,0,1,0.0,0,No
+CUC0373,22.0,Female,Santa Marta,5.31,472.0,4.06,Medium-Low,0,1,0.0,1,Yes
+CUC0374,21.0,Female,Barranquilla,5.85,,5.42,Medium-Low,0,0,1.0,1,Yes
+CUC0375,24.0,Female,Medellín,5.77,236.0,,Low,0,0,0.0,1,Yes
+CUC0376,18.0,Female,Barranquilla,7.37,237.0,3.06,Medium,1,0,1.0,1,Yes
+CUC0377,21.0,Female,Barranquilla,9.28,337.0,5.15,Medium-High,0,0,0.0,0,No
+CUC0378,20.0,Female,Barranquilla,9.88,340.0,6.23,Medium-Low,1,1,1.0,0,No
+CUC0379,24.0,Female,Valledupar,7.97,340.0,5.36,Medium,1,0,0.0,1,Yes
+CUC0380,18.0,Female,Santa Marta,7.8,296.0,4.2,Medium-High,0,0,1.0,1,Yes
+CUC0381,12.0,Male,Cúcuta,5.04,303.0,4.44,Medium-High,1,0,0.0,0,No
+CUC0382,18.0,Female,Medellín,6.55,328.0,5.14,Low,0,1,0.0,1,Yes
+CUC0383,16.0,Female,Barranquilla,6.25,315.0,4.53,High,1,1,0.0,1,Yes
+CUC0384,18.0,Male,Medellín,6.45,188.0,3.35,Medium-Low,0,0,1.0,1,Yes
+CUC0385,18.0,Female,Medellín,7.0,297.0,5.88,Medium-Low,1,0,0.0,1,Yes
+CUC0386,20.0,Male,Montería,6.63,263.0,6.05,Low,0,1,0.0,0,No
+CUC0387,,Male,Barranquilla,4.82,320.0,3.65,Medium-Low,0,1,1.0,1,Yes
+CUC0388,23.0,Female,Medellín,8.1,474.0,5.94,Low,1,0,0.0,1,Yes
+CUC0389,21.0,Male,Barranquilla,5.91,330.0,5.08,Medium-Low,0,0,0.0,1,Yes
+CUC0390,18.0,Female,Bogotá,7.49,293.0,4.81,Medium-Low,0,0,0.0,0,No
+CUC0391,18.0,Female,Cali,9.69,361.0,6.4,Medium-High,0,0,0.0,1,Yes
+CUC0392,20.0,Female,Medellín,6.1,337.0,5.43,Medium-High,1,0,1.0,1,Yes
+CUC0393,17.0,Male,Bogotá,4.16,333.0,2.15,Medium-Low,0,1,1.0,1,Yes
+CUC0394,23.0,Male,Bogotá,6.86,343.0,6.33,Medium-High,0,0,0.0,0,No
+CUC0395,22.0,Female,Medellín,8.52,423.0,6.44,Medium-High,0,1,1.0,0,No
+CUC0396,19.0,Prefer not to say,Santa Marta,,248.0,,Medium,0,0,0.0,0,No
+CUC0397,16.0,Female,Bucaramanga,5.72,336.0,4.51,Low,0,1,0.0,0,No
+CUC0398,22.0,Male,Cúcuta,9.9,259.0,,,0,1,0.0,0,No
+CUC0399,19.0,Female,Santa Marta,6.64,341.0,3.48,High,0,0,0.0,1,Yes
+CUC0400,22.0,Female,Bogotá,7.07,259.0,6.08,Medium,0,0,0.0,0,No
+CUC0401,16.0,Female,Cali,10.0,287.0,6.26,Medium-Low,0,1,1.0,1,Yes
+CUC0402,18.0,Male,Bogotá,5.4,294.0,4.59,Medium,1,0,1.0,0,No
+CUC0403,20.0,Female,Barranquilla,7.5,364.0,6.42,Medium,0,0,0.0,0,No
+CUC0404,20.0,Female,Montería,7.76,361.0,4.74,Medium,0,0,0.0,1,Yes
+CUC0405,19.0,Non-binary,Barranquilla,8.5,241.0,5.7,Low,1,1,1.0,0,No
+CUC0406,21.0,Male,Pereira,7.32,313.0,4.93,Medium-Low,0,0,1.0,1,Yes
+CUC0407,17.0,Female,Medellín,7.57,271.0,5.79,Medium-High,1,1,1.0,0,No
+CUC0408,19.0,Female,Cartagena,6.73,241.0,2.56,,0,0,0.0,1,Yes
+CUC0409,20.0,Male,Cartagena,7.52,298.0,5.08,Low,0,1,1.0,1,Yes
+CUC0410,21.0,Female,Bucaramanga,6.79,293.0,4.27,High,0,0,0.0,0,No
+CUC0411,21.0,Female,Cartagena,7.95,443.0,6.62,Medium-Low,1,1,0.0,1,Yes
+CUC0412,17.0,Male,Cartagena,6.76,334.0,5.47,Medium,1,0,0.0,0,No
+CUC0413,16.0,Male,Barranquilla,0.5,234.0,4.21,Medium,0,1,0.0,1,Yes
+CUC0414,22.0,Female,Medellín,7.16,279.0,4.26,Medium-High,0,1,0.0,0,No
+CUC0415,20.0,Male,Barranquilla,8.55,366.0,5.94,High,1,0,0.0,0,No
+CUC0416,18.0,Female,Cali,7.14,425.0,4.96,Medium-Low,0,0,0.0,1,Yes
+CUC0417,23.0,Male,Medellín,5.07,223.0,4.38,Medium-High,0,0,1.0,0,No
+CUC0418,20.0,Female,Cali,8.71,207.0,4.83,Low,1,0,0.0,1,Yes
+CUC0419,22.0,Male,Barranquilla,6.11,413.0,2.61,Medium,1,1,0.0,0,No
+CUC0420,20.0,Female,Barranquilla,6.42,331.0,4.54,Medium,0,0,0.0,1,Yes
+CUC0421,24.0,Non-binary,Cali,6.49,262.0,3.56,Medium,1,0,1.0,0,No
+CUC0422,23.0,Non-binary,Barranquilla,8.85,339.0,4.55,Medium-Low,1,1,0.0,1,Yes
+CUC0423,19.0,Female,Barranquilla,4.64,165.0,1.96,Medium-High,0,0,0.0,1,Yes
+CUC0424,21.0,Male,Barranquilla,,310.0,6.46,Low,0,0,0.0,0,No
+CUC0425,21.0,Female,Cúcuta,8.47,328.0,6.98,Low,0,0,1.0,0,No
+CUC0426,22.0,Male,Cali,,361.0,5.81,Medium,1,1,1.0,0,No
+CUC0427,18.0,Male,Bogotá,7.13,254.0,4.19,Medium-Low,1,1,0.0,0,No
+CUC0428,,Male,Barranquilla,7.54,315.0,5.69,Medium-High,0,1,0.0,0,No
+CUC0429,22.0,Female,Bogotá,7.83,259.0,4.66,Medium-Low,1,0,1.0,1,Yes
+CUC0430,16.0,Female,Santa Marta,7.97,324.0,4.91,Low,0,1,0.0,1,Yes
+CUC0431,17.0,Female,Cartagena,7.87,261.0,4.07,Medium-High,0,0,0.0,0,No
+CUC0432,16.0,Male,Barranquilla,7.31,288.0,,Medium,0,0,0.0,1,Yes
+CUC0433,19.0,Male,Barranquilla,6.96,255.0,4.31,,0,0,0.0,0,No
+CUC0434,21.0,Prefer not to say,Barranquilla,7.02,346.0,5.38,Medium,1,0,0.0,0,No
+CUC0435,23.0,Male,Cartagena,6.97,357.0,5.19,Medium,0,0,0.0,0,No
+CUC0436,20.0,Male,Santa Marta,8.56,297.0,5.26,Medium,1,0,0.0,0,No
+CUC0437,23.0,Male,Barranquilla,7.91,312.0,4.58,Medium-Low,0,0,,0,No
+CUC0438,17.0,Female,Barranquilla,3.67,230.0,3.58,Medium-High,0,0,0.0,1,Yes
+CUC0439,16.0,Female,Barranquilla,7.99,294.0,4.17,Medium-High,1,1,1.0,1,Yes
+CUC0440,19.0,Male,Valledupar,,307.0,5.88,Medium,0,0,0.0,0,No
+CUC0441,20.0,Male,Barranquilla,7.18,454.0,5.05,Low,0,1,0.0,1,Yes
+CUC0442,19.0,Female,Santa Marta,6.73,249.0,3.85,Medium-High,0,0,0.0,1,Yes
+CUC0443,16.0,Female,Cartagena,8.55,391.0,4.87,Medium,1,1,1.0,1,Yes
+CUC0444,19.0,Male,Bogotá,8.34,365.0,5.49,,0,0,1.0,1,Yes
+CUC0445,17.0,Non-binary,Barranquilla,6.27,325.0,5.65,Medium-Low,0,0,0.0,1,Yes
+CUC0446,21.0,Male,Barranquilla,7.69,407.0,6.37,Medium-High,0,0,1.0,0,No
+CUC0447,20.0,Male,Cartagena,9.9,330.0,5.57,,0,1,0.0,0,No
+CUC0448,18.0,Female,Santa Marta,,331.0,4.95,Low,1,1,1.0,1,Yes
+CUC0449,18.0,Male,Cartagena,6.45,307.0,3.75,Medium-Low,0,0,1.0,1,Yes
+CUC0450,17.0,Female,Medellín,8.23,377.0,5.67,Medium-High,0,0,,1,Yes
+CUC0451,19.0,Male,Barranquilla,8.34,370.0,5.27,Low,0,1,0.0,1,Yes
+CUC0452,21.0,Male,Valledupar,7.82,276.0,6.37,High,0,1,0.0,0,No
+CUC0453,18.0,Prefer not to say,Santa Marta,8.07,237.0,3.98,Medium,1,0,0.0,1,Yes
+CUC0454,21.0,Male,Barranquilla,7.82,299.0,6.12,Medium,0,0,0.0,0,No
+CUC0455,18.0,Female,Valledupar,6.43,266.0,5.29,Medium-Low,1,0,0.0,1,Yes
+CUC0456,18.0,Male,Cartagena,7.72,307.0,6.96,Medium-Low,0,1,0.0,0,No
+CUC0457,19.0,Male,Cartagena,8.16,378.0,5.57,High,0,0,,1,Yes
+CUC0458,17.0,Male,Cali,8.11,285.0,6.0,,1,1,0.0,0,No
+CUC0459,18.0,Female,Santa Marta,8.63,308.0,7.78,Medium,0,0,0.0,0,No
+CUC0460,17.0,Male,Cartagena,8.05,313.0,4.94,Medium-Low,1,0,0.0,1,Yes
+CUC0461,23.0,Female,Barranquilla,7.62,357.0,4.19,Low,1,0,1.0,0,No
+CUC0462,20.0,Female,Bogotá,8.48,186.0,3.24,Low,0,1,0.0,1,Yes
+CUC0463,18.0,Non-binary,Pereira,7.17,277.0,5.53,Medium,0,1,0.0,1,Yes
+CUC0464,20.0,Male,Barranquilla,6.14,322.0,3.0,High,1,0,1.0,1,Yes
+CUC0465,19.0,Female,Bogotá,7.0,376.0,5.07,Medium-Low,0,1,0.0,1,Yes
+CUC0466,,Female,Bogotá,6.31,283.0,4.93,,0,0,0.0,0,No
+CUC0467,21.0,Female,Bogotá,6.39,207.0,4.28,Medium-Low,0,0,0.0,1,Yes
+CUC0468,21.0,Female,Cartagena,7.03,344.0,5.61,Medium,0,0,0.0,1,Yes
+CUC0469,18.0,Female,Cúcuta,6.25,275.0,4.66,Medium-Low,1,0,1.0,1,Yes
+CUC0470,18.0,Female,Barranquilla,6.83,245.0,5.69,Medium-High,0,0,0.0,1,Yes
+CUC0471,19.0,Male,Barranquilla,4.93,276.0,3.02,Medium,0,1,0.0,0,No
+CUC0472,16.0,Male,Barranquilla,7.46,300.0,4.55,Medium,0,0,0.0,1,Yes
+CUC0473,16.0,Female,Bucaramanga,7.2,277.0,4.21,Low,0,1,0.0,1,Yes
+CUC0474,22.0,Female,Cartagena,6.22,189.0,4.68,High,0,0,1.0,0,No
+CUC0475,23.0,Female,Barranquilla,7.99,359.0,6.56,Medium-Low,1,1,0.0,1,Yes
+CUC0476,19.0,Female,Santa Marta,8.33,380.0,6.43,Low,0,0,0.0,1,Yes
+CUC0477,21.0,Male,Bucaramanga,5.27,346.0,5.51,Medium,1,0,0.0,0,No
+CUC0478,20.0,Male,Montería,6.28,247.0,3.25,Medium,1,0,0.0,1,Yes
+CUC0479,26.0,Female,Pereira,6.28,299.0,6.12,Medium-Low,0,0,0.0,1,Yes
+CUC0480,22.0,Male,Barranquilla,6.07,310.0,5.96,Medium-Low,0,1,1.0,1,Yes
+CUC0481,19.0,Male,Santa Marta,8.2,343.0,6.41,Medium,0,0,1.0,1,Yes
+CUC0482,18.0,Female,Medellín,6.97,347.0,6.82,Low,0,1,1.0,1,Yes
+CUC0483,16.0,Male,Montería,6.88,270.0,0.2,Medium-High,1,0,1.0,0,No
+CUC0484,20.0,Female,Cali,4.8,315.0,3.58,Medium,1,0,0.0,1,Yes
+CUC0485,18.0,Male,Santa Marta,7.96,335.0,4.93,Medium-Low,0,0,0.0,0,No
+CUC0486,17.0,Female,Cartagena,5.71,390.0,5.56,Medium-Low,0,1,1.0,0,No
+CUC0487,18.0,Male,Barranquilla,7.27,349.0,4.42,,1,1,1.0,1,Yes
+CUC0488,17.0,Male,Medellín,7.53,353.0,6.19,Medium,1,0,,1,Yes
+CUC0489,23.0,Male,Sincelejo,8.83,315.0,7.1,Medium,0,0,0.0,0,No
+CUC0490,21.0,Male,Cúcuta,5.63,388.0,5.49,Medium-Low,0,0,0.0,0,No
+CUC0491,19.0,Male,Barranquilla,3.58,333.0,3.86,Medium,0,1,1.0,0,No
+CUC0492,75.0,Female,Barranquilla,7.42,263.0,4.03,High,1,1,1.0,1,Yes
+CUC0493,20.0,Female,Barranquilla,9.36,387.0,5.77,Medium-Low,0,0,1.0,0,No
+CUC0494,18.0,Male,Cali,8.69,348.0,7.12,Medium-High,0,0,0.0,0,No
+CUC0495,23.0,Female,Santa Marta,7.45,286.0,5.77,Medium-Low,0,0,,0,No
+CUC0496,21.0,Female,Barranquilla,6.61,284.0,4.64,Low,0,1,,1,Yes
+CUC0497,17.0,Female,Medellín,8.17,326.0,5.26,Low,0,0,1.0,1,Yes
+CUC0498,19.0,Male,Montería,6.03,335.0,2.9,Medium-Low,1,1,0.0,0,No
+CUC0499,18.0,Female,Cali,7.77,321.0,4.46,Low,0,0,0.0,1,Yes
+CUC0500,17.0,Male,Medellín,7.81,327.0,7.2,Low,0,1,1.0,0,No
+CUC0501,21.0,Male,Cartagena,8.47,403.0,5.08,Medium-High,0,1,0.0,1,Yes
+CUC0502,,Prefer not to say,Medellín,10.0,369.0,6.88,Medium-High,0,1,1.0,0,No
+CUC0503,17.0,Male,Barranquilla,7.67,320.0,,Medium,0,1,0.0,0,No
+CUC0504,21.0,Female,Medellín,6.59,362.0,4.01,Low,0,1,1.0,0,No
+CUC0505,18.0,Female,Cali,,253.0,4.91,Low,0,0,0.0,1,Yes
+CUC0506,19.0,Female,Bucaramanga,5.08,332.0,5.12,Low,0,0,1.0,1,Yes
+CUC0507,18.0,Female,Cartagena,6.37,410.0,5.34,Medium,0,0,1.0,0,No
+CUC0508,18.0,Male,Santa Marta,6.71,298.0,7.39,Medium-High,0,1,0.0,1,Yes
+CUC0509,20.0,Male,Barranquilla,6.57,263.0,3.03,Medium-Low,1,0,0.0,1,Yes
+CUC0510,18.0,Female,Medellín,7.38,,5.92,Low,1,1,0.0,0,No
+CUC0511,20.0,Male,Barranquilla,6.21,250.0,4.14,Medium,0,1,0.0,0,No
+CUC0512,19.0,Male,Barranquilla,8.55,267.0,6.14,Medium-Low,0,0,1.0,0,No
+CUC0513,19.0,Male,Cali,7.2,290.0,,Medium-Low,1,0,0.0,0,No
+CUC0514,18.0,Male,Sincelejo,7.19,233.0,3.97,Medium,0,0,,1,Yes
+CUC0515,18.0,Male,Barranquilla,6.81,311.0,5.14,Medium,1,0,0.0,0,No
+CUC0516,21.0,Male,Bogotá,7.39,360.0,3.81,Low,1,0,1.0,1,Yes
+CUC0517,21.0,Female,Santa Marta,8.19,260.0,5.79,Low,0,0,1.0,0,No
+CUC0518,18.0,Female,Barranquilla,6.16,394.0,5.4,High,0,1,0.0,1,Yes
+CUC0519,20.0,Female,Medellín,6.41,338.0,5.49,Medium-Low,1,1,0.0,0,No
+CUC0520,21.0,Male,Cali,,367.0,6.23,Low,0,0,0.0,0,No
+CUC0521,16.0,Male,Cartagena,5.58,274.0,4.49,Low,0,0,0.0,0,No
+CUC0522,21.0,Male,Barranquilla,6.22,45.0,5.07,Low,0,0,0.0,1,Yes
+CUC0523,18.0,Female,Bogotá,6.63,250.0,3.69,Medium-Low,0,1,0.0,1,Yes
+CUC0524,21.0,Female,Santa Marta,8.25,359.0,5.23,Medium-High,1,1,0.0,0,No
+CUC0525,18.0,Male,Medellín,7.52,319.0,6.37,Medium-Low,1,0,0.0,0,No
+CUC0526,16.0,Female,Barranquilla,7.43,340.0,6.68,Medium-Low,1,0,0.0,1,Yes
+CUC0527,16.0,Male,Santa Marta,8.22,245.0,,Medium,0,1,0.0,0,No
+CUC0528,20.0,Female,Barranquilla,7.04,261.0,4.78,Medium,0,1,0.0,0,No
+CUC0529,20.0,Female,Cali,7.67,343.0,4.7,Medium-High,0,0,1.0,1,Yes
+CUC0530,18.0,Female,Barranquilla,7.08,258.0,5.79,Medium-High,0,1,1.0,0,No
+CUC0531,21.0,Female,Cúcuta,7.52,335.0,5.99,Low,0,0,0.0,1,Yes
+CUC0532,16.0,Female,Bogotá,6.5,235.0,6.08,Medium,1,0,0.0,0,No
+CUC0533,19.0,Male,Bogotá,4.27,357.0,3.27,Medium-Low,1,1,1.0,1,Yes
+CUC0534,17.0,Female,Barranquilla,7.04,242.0,4.28,High,0,1,1.0,0,No
+CUC0535,18.0,Male,Bogotá,8.91,,6.26,Medium-Low,0,0,0.0,0,No
+CUC0536,20.0,Female,Bucaramanga,8.31,344.0,6.39,High,0,1,0.0,0,No
+CUC0537,18.0,Female,Sincelejo,8.36,272.0,5.2,Medium,0,0,0.0,0,No
+CUC0538,19.0,Female,Bogotá,,342.0,5.17,Medium-Low,1,1,0.0,0,No
+CUC0539,22.0,Male,Bogotá,,324.0,6.03,Medium,0,0,0.0,0,No
+CUC0540,18.0,Female,Cali,7.44,280.0,5.68,High,1,1,0.0,1,Yes
+CUC0541,21.0,Female,Bucaramanga,6.46,255.0,3.61,Medium-High,0,1,0.0,0,No
+CUC0542,17.0,Female,Cartagena,6.82,202.0,5.5,,0,0,0.0,1,Yes
+CUC0543,21.0,Male,Bogotá,7.94,329.0,6.6,Medium,1,1,0.0,0,No
+CUC0544,22.0,Male,Bogotá,8.64,224.0,5.35,Medium-Low,0,1,0.0,1,Yes
+CUC0545,16.0,Male,Cali,7.03,315.0,5.13,Low,0,1,,1,Yes
+CUC0546,18.0,Male,Barranquilla,6.66,,5.27,Medium-Low,0,0,0.0,0,No
+CUC0547,21.0,Female,Cartagena,7.2,347.0,4.55,Medium-Low,0,1,0.0,1,Yes
+CUC0548,19.0,Male,Bogotá,7.92,293.0,5.35,Medium-High,1,1,1.0,0,No
+CUC0549,20.0,Non-binary,Santa Marta,5.47,292.0,,Medium-Low,0,0,0.0,1,Yes
+CUC0550,18.0,Male,Barranquilla,4.44,350.0,4.89,Medium-High,1,1,1.0,0,No
+CUC0551,20.0,Male,Cartagena,6.54,328.0,3.51,Low,0,0,1.0,0,No
+CUC0552,,Female,Medellín,,327.0,5.9,Medium-Low,0,0,0.0,0,No
+CUC0553,22.0,Female,Cartagena,6.59,,4.68,Medium-Low,1,0,0.0,1,Yes
+CUC0554,20.0,Female,Barranquilla,7.02,226.0,4.32,Medium-Low,0,0,0.0,1,Yes
+CUC0555,20.0,Female,Cartagena,6.66,352.0,4.54,Low,0,1,1.0,1,Yes
+CUC0556,19.0,Female,Medellín,8.94,344.0,5.83,Low,0,0,1.0,1,Yes
+CUC0557,19.0,Male,Medellín,7.59,254.0,6.22,Medium,0,1,1.0,0,No
+CUC0558,19.0,Prefer not to say,Cartagena,7.56,297.0,2.94,Medium-Low,0,0,0.0,1,Yes
+CUC0559,20.0,Non-binary,Cali,7.95,308.0,6.57,Medium-Low,0,0,0.0,1,Yes
+CUC0560,19.0,Female,Santa Marta,5.83,,4.75,Medium-Low,0,0,0.0,0,No
+CUC0561,20.0,Male,Barranquilla,8.45,328.0,4.68,Medium-High,0,0,0.0,0,No
+CUC0562,24.0,Female,Montería,7.11,389.0,4.57,Medium-High,1,1,0.0,0,No
+CUC0563,21.0,Male,Medellín,8.0,369.0,7.32,Medium-Low,0,1,0.0,0,No
+CUC0564,19.0,Male,Barranquilla,,,3.24,Medium-Low,1,1,1.0,1,Yes
+CUC0565,22.0,Male,Barranquilla,5.34,344.0,3.43,Low,0,0,0.0,1,Yes
+CUC0566,19.0,Male,Bogotá,8.18,383.0,7.0,High,0,0,0.0,0,No
+CUC0567,16.0,Female,Santa Marta,7.65,331.0,5.73,Low,1,0,0.0,1,Yes
+CUC0568,,Female,Cali,6.12,370.0,4.13,Medium-Low,0,0,1.0,1,Yes
+CUC0569,16.0,Female,Santa Marta,6.16,421.0,5.49,Medium-Low,1,0,1.0,0,No
+CUC0570,19.0,Male,Medellín,8.55,366.0,5.12,Medium-Low,0,1,0.0,1,Yes
+CUC0571,20.0,Male,Bogotá,5.77,324.0,5.53,Low,0,0,0.0,1,Yes
+CUC0572,23.0,Male,Barranquilla,9.17,367.0,7.28,Medium,0,1,0.0,0,No
+CUC0573,20.0,Prefer not to say,Bogotá,6.12,318.0,5.14,Low,0,0,1.0,0,No
+CUC0574,19.0,Male,Bogotá,7.97,311.0,5.78,Medium,1,0,0.0,0,No
+CUC0575,21.0,Female,Barranquilla,6.81,291.0,6.4,Low,0,1,0.0,1,Yes
+CUC0576,16.0,Female,Barranquilla,,396.0,5.94,Low,1,0,0.0,1,Yes
+CUC0577,20.0,Male,Cartagena,6.55,265.0,3.47,Medium-High,1,1,0.0,0,No
+CUC0578,21.0,Female,Cali,7.0,394.0,5.92,Low,0,1,1.0,1,Yes
+CUC0579,17.0,Female,Sincelejo,7.25,337.0,7.16,Medium-High,0,0,0.0,0,No
+CUC0580,22.0,Female,Cúcuta,6.0,233.0,3.18,Medium,1,1,0.0,1,Yes
+CUC0581,20.0,Female,Cartagena,8.09,330.0,5.3,Low,1,0,0.0,1,Yes
+CUC0582,19.0,Male,Bogotá,6.58,194.0,4.5,High,0,0,0.0,1,Yes
+CUC0583,21.0,Male,Cartagena,6.93,344.0,5.13,Medium-Low,0,1,1.0,1,Yes
+CUC0584,24.0,Female,Santa Marta,6.01,359.0,3.97,Medium-High,0,0,0.0,0,No
+CUC0585,20.0,Female,Barranquilla,,277.0,4.53,Low,1,1,1.0,1,Yes
+CUC0586,20.0,Male,Bogotá,6.97,317.0,,,0,1,,0,No
+CUC0587,19.0,Female,Montería,10.0,417.0,7.18,Low,1,1,0.0,1,Yes
+CUC0588,18.0,Female,Bogotá,8.14,282.0,4.54,Medium,0,0,0.0,0,No
+CUC0589,,Female,Cartagena,7.18,252.0,3.35,Medium,0,0,0.0,1,Yes
+CUC0590,18.0,Male,Cartagena,6.88,391.0,5.67,Medium-High,0,1,1.0,0,No
+CUC0591,20.0,Female,Barranquilla,7.23,418.0,6.75,Medium-High,0,0,0.0,0,No
+CUC0592,19.0,Female,Bogotá,7.86,310.0,5.82,Medium-High,0,0,0.0,0,No
+CUC0593,20.0,Male,Bogotá,5.78,,,Medium-High,0,0,0.0,0,No
+CUC0594,,Male,Barranquilla,8.54,384.0,5.62,Low,0,0,1.0,0,No
+CUC0595,22.0,Non-binary,Barranquilla,8.06,269.0,,Medium-Low,0,0,0.0,0,No
+CUC0596,18.0,Male,Montería,8.06,283.0,6.08,Medium-Low,0,1,0.0,1,Yes
+CUC0597,19.0,Female,Barranquilla,7.73,378.0,6.57,Medium-Low,1,1,0.0,1,Yes
+CUC0598,18.0,Female,Medellín,7.22,403.0,4.28,Medium-Low,0,0,0.0,1,Yes
+CUC0599,19.0,Male,Barranquilla,8.01,341.0,7.08,Medium,0,0,1.0,0,No
+CUC0600,20.0,Female,Cúcuta,7.91,262.0,5.65,Low,0,0,0.0,0,No
